@@ -1,0 +1,1 @@
+[2025-10-01 14:00:52] Error: [8] session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\mar\admin\settings.php on line 2
